@@ -39,6 +39,8 @@ h1, h2 { margin: 0; font: 400 clamp(3.6rem, 8vw, 7.4rem)/.91 var(--serif); lette
 .hero-button { outline: 1px solid var(--lime); outline-offset: 5px; }
 .pill:hover, .black-pill:hover { transform: translateY(-2px); }
 .pill span { font-size: 1rem; }
+.arrow-icon { display: inline-block; width: 1em; height: 1em; flex: none; overflow: visible; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; vertical-align: middle; }
+.arrow-down { width: 1.1em; height: 1.1em; }
 .hero-note { position: absolute; bottom: 43px; left: 6.4%; margin: 0; font-size: .68rem; letter-spacing: .06em; }
 .scroll-cue { position: absolute; right: 6.4%; bottom: 33px; display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid rgba(255,255,255,.6); border-radius: 50%; color: white; font-size: 1.1rem; text-decoration: none; }
 .story { display: grid; grid-template-columns: 1fr .78fr; align-items: center; gap: clamp(55px, 10vw, 150px); max-width: 1440px; margin: auto; padding: 120px 11%; }
