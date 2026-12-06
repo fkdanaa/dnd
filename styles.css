@@ -14,6 +14,7 @@ body { margin: 0; background: var(--paper); color: var(--brown-deep); font-famil
 body:has(dialog[open]) { overflow: hidden; }
 a { color: inherit; }
 button, input, textarea { font: inherit; }
+button { -webkit-appearance: none; appearance: none; }
 .section { position: relative; }
 .site-header { position: absolute; z-index: 5; top: 0; left: 0; width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 25px 6.4%; color: white; }
 .logo { display: inline-flex; align-items: baseline; gap: 12px; color: inherit; font: 400 2.1rem/.9 var(--serif); text-decoration: none; letter-spacing: 0; }
@@ -127,7 +128,6 @@ h1, h2 { margin: 0; font: 400 clamp(3.6rem, 8vw, 7.4rem)/.91 var(--serif); lette
   .main-nav a { font-size: .65rem; }
   .hero { min-height: 660px; height: 90svh; padding-right: 7%; padding-left: 7%; }
   .hero-description { max-width: 310px; font-size: .9rem; }
-  .pill { gap: 12px; padding: 0 15px; font-size: .7rem; }
   .story { grid-template-columns: 1fr; gap: 32px; padding: 76px 8%; }
   .story h2, .section-heading h2, .proof h2, .contact h2 { font-size: clamp(3.3rem, 15vw, 5rem); }
   .story-portrait { width: min(100%, 350px); justify-self: start; }
